@@ -11,3 +11,6 @@
 * It addresses two simultaneous requirements:
   * Deliver data that’s understandable to the business users
   * Deliver fast query performance.
+
+* Example business - We sell products in various markets and measure our performance over time.
+   Dimensional designers listen carefully to the emphasis on product, market, and time.
