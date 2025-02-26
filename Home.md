@@ -21,4 +21,5 @@
 
 * Fact Table
   * You should strive to store the low-level measurement data resulting from a business process in a single dimensional model. 
+  * The term fact represents a business measure.
 
