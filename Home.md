@@ -19,3 +19,6 @@
 * The industry sometimes refers to 3NF models as entity-relationship (ER) models.
 * detailed, atomic information be loaded into a star schema; optional OLAP cubes are then populated from the star schema.
 
+* Fact Table
+  * You should strive to store the low-level measurement data resulting from a business process in a single dimensional model. 
+
