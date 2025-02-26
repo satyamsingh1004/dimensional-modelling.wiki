@@ -14,3 +14,6 @@
 
 * Example business - We sell products in various markets and measure our performance over time.
    Dimensional designers listen carefully to the emphasis on product, market, and time.
+
+* third normal form (3NF) models seek to remove data redundancies.
+
