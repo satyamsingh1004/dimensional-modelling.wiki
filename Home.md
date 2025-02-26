@@ -16,4 +16,5 @@
    Dimensional designers listen carefully to the emphasis on product, market, and time.
 
 * third normal form (3NF) models seek to remove data redundancies.
+* The industry sometimes refers to 3NF models as entity-relationship (ER) models.
 
