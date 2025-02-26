@@ -17,4 +17,5 @@
 
 * third normal form (3NF) models seek to remove data redundancies.
 * The industry sometimes refers to 3NF models as entity-relationship (ER) models.
+* detailed, atomic information be loaded into a star schema; optional OLAP cubes are then populated from the star schema.
 
