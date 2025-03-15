@@ -21,6 +21,27 @@
 
 ### Grain of the fact table
 * all fact table grains fall into one of three categories: transaction, periodic snapshot, and accumulating snapshot. 
+* Imagine a fact table as a record of "events" in your business, like sales, inventory changes, or patient visits. The "grain" of a fact table is how 
+  detailed each "event" is recorded. These events can be categorized into three main types based on how they capture time:
+  1. Transaction Grain: Think of it like a receipt. Each row in the fact table represents a single, individual event that happened at a specific point 
+     in time. Example: Every time a customer buys something, a new row is added to the "Sales" fact table, recording what was bought, when, and by 
+     whom. Key Feature: Very detailed, captures events as they occur.
+  2. Periodic Snapshot Grain: Think of it like a daily or monthly report. Each row in the fact table represents a summary or a "snapshot" of the state 
+     of something at a specific point in time (like the end of a day, month, or year).
+     Example: An "Inventory Snapshot" fact table might record the quantity of each product in stock at the end of each day. It doesn't show every 
+     individual stock change, just the final amount.
+     Key Feature: Summarizes data at regular intervals, showing the state of something at a specific point in time.
+  3. Accumulating Snapshot Grain:
+     Think of it like a progress tracker for a process. Each row in the fact table represents a stage or status of a process that has a defined 
+     beginning and end.
+     Example: An "Order Fulfillment" fact table might track the progress of each order, with columns showing the dates when the order was placed, 
+     shipped, and delivered. The row is updated as each stage is completed.
+     Key Feature: Tracks the progress of a process over time, with each row being updated as the process advances.
+     In simpler terms: 
+     Transaction: Every single action recorded.
+     Periodic Snapshot: State of something at a specific time.
+     Accumulating Snapshot: Progress of a process through its life cycle.
+     These three categories help you understand how time is represented in your fact tables, which is crucial for analyzing business data effectively.
 
 ### Examples
 1. ![image](https://github.com/user-attachments/assets/5b987255-73a5-4c31-9c8a-a07313747431)
