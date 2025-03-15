@@ -10,11 +10,10 @@
 * Principles:
   * One of the core tenets of dimensional modeling is that all the measurement rows in a fact table must be at the same grain.
 
-
-
 ![image](https://github.com/user-attachments/assets/5b987255-73a5-4c31-9c8a-a07313747431)
 
 * Types:
   * semi-additive
     Semi-additive facts, such as account balances, cannot be summed across the time dimension.
   * non-additive
+    * Non-additive facts, such as unit prices, can never be added. You are forced to use counts and averages
