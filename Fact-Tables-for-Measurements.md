@@ -12,8 +12,11 @@
   less space.
 * You should not store redundant textual information in fact tables. Unless the text is unique for every row in the fact table, it belongs in the 
   dimension table.
+* if there is no sales activity for a given product, you don’t put any rows in the table. 
+### Characteristics
+* Fact tables tend to be deep in terms of the number of rows, but narrow in terms of the number of columns.
 
-* Principles:
+### Principles:
   * One of the core tenets of dimensional modeling is that all the measurement rows in a fact table must be at the same grain.
 
 ![image](https://github.com/user-attachments/assets/5b987255-73a5-4c31-9c8a-a07313747431)
