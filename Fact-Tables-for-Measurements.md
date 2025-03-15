@@ -6,6 +6,7 @@
 * The idea that a measurement event in the physical world has a one-to-one relationship to a single row in the corresponding fact table is a bedrock 
   principle for dimensional modeling. 
 * The most useful facts are numeric and additive, such as dollar sales amount. 
+* It is theoretically possible for a measured fact to be textual; however, the condition rarely arises.
 
 * Principles:
   * One of the core tenets of dimensional modeling is that all the measurement rows in a fact table must be at the same grain.
