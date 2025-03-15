@@ -1,0 +1,1 @@
+* third normal form (3NF) models: seek to remove data redundancies
