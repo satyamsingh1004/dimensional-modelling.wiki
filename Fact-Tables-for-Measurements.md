@@ -9,7 +9,9 @@
 * It is theoretically possible for a measured fact to be textual; however, the condition rarely arises.
 * In most cases, a textual measurement is a description of something and is drawn from a discrete list of values. The designer should make every 
   effort to put textual data into dimensions where they can be correlated more effectively with the other textual dimension attributes and consume much 
-  less space. 
+  less space.
+* You should not store redundant textual information in fact tables. Unless the text is unique for every row in the fact table, it belongs in the 
+  dimension table.
 
 * Principles:
   * One of the core tenets of dimensional modeling is that all the measurement rows in a fact table must be at the same grain.
