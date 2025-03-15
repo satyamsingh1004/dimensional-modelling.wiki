@@ -13,3 +13,7 @@
 
 
 ![image](https://github.com/user-attachments/assets/5b987255-73a5-4c31-9c8a-a07313747431)
+
+* Types:
+  * semi-additive
+  * non-additive
