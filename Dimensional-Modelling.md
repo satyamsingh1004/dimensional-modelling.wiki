@@ -3,3 +3,5 @@
   * Deliver fast query performance.
 
 * Business: "We sell products in various markets and measure our performance over time"
+  Dimensions: product, market, and time.
+  Fact/Measure: sales volume or profit 
