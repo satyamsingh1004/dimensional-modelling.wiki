@@ -3,4 +3,5 @@
   * Information must be consistent: If two performance measures have the same name, they must mean the same thing. 
   * Adaptable to change
   * Information must be present in timely manner
-  * 
+  * Secure
+  * Acceptable to business
