@@ -9,4 +9,8 @@
 * A dimensional model contains the same information as a normalized model, but packages the data in a format that delivers user understandability, query
 performance, and resilience to change.
 
+* If your DW/BI environment includes either star schemas or OLAP cubes, it leverages dimensional concepts. Both stars and cubes have a common logical design with recognizable dimensions; however, the physical implementation differs.
+
+
+
 
