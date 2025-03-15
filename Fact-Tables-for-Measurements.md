@@ -57,4 +57,5 @@
 * You access the fact table via the dimension tables joined to it.
 
 ### Primary Key
-* The fact table generally has its own primary key composed of a subset of the foreign keys. This key is often called a composite key. Every table that has a composite key is a fact table. Fact tables express many-to-many relationships. All others are dimension tables.
+* The fact table generally has its own primary key composed of a subset of the foreign keys. This key is often called a composite key. Every table that has a composite key is a fact table. Fact tables express many-to-many relationships. All others are dimension tables. There are usually a handful of dimensions that together uniquely identify each fact table row. After this subset of the overall dimension list has been identified, the
+rest of the dimensions take on a single value in the context of the fact table row’s primary key. 
