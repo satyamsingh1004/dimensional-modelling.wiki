@@ -3,6 +3,8 @@
 * Each row in a fact table corresponds to a measurement event.
 * The data on each row is at a specific level of detail, referred to as the grain
 * Business process measurement events translate into fact tables
+* The idea that a measurement event in the physical world has a one-to-one relationship to a single row in the corresponding fact table is a bedrock 
+  principle for dimensional modeling. 
 
 * Principles:
   * One of the core tenets of dimensional modeling is that all the measurement rows in a fact table must be at the same grain.
