@@ -42,6 +42,7 @@
      Periodic Snapshot: State of something at a specific time.
      Accumulating Snapshot: Progress of a process through its life cycle.
      These three categories help you understand how time is represented in your fact tables, which is crucial for analyzing business data effectively.
+     Transaction grain fact tables are the most common. 
 
 ### Examples
 1. ![image](https://github.com/user-attachments/assets/5b987255-73a5-4c31-9c8a-a07313747431)
@@ -51,3 +52,6 @@
     Semi-additive facts, such as account balances, cannot be summed across the time dimension.
   * non-additive
     * Non-additive facts, such as unit prices, can never be added. You are forced to use counts and averages
+
+### Important Notes
+* You access the fact table via the dimension tables joined to it.
