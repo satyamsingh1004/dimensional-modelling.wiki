@@ -19,9 +19,13 @@
 ### Principles:
   * One of the core tenets of dimensional modeling is that all the measurement rows in a fact table must be at the same grain.
 
-![image](https://github.com/user-attachments/assets/5b987255-73a5-4c31-9c8a-a07313747431)
+### Grain of the fact table
+* all fact table grains fall into one of three categories: transaction, periodic snapshot, and accumulating snapshot. 
 
-* Types:
+### Examples
+1. ![image](https://github.com/user-attachments/assets/5b987255-73a5-4c31-9c8a-a07313747431)
+
+### Types
   * semi-additive
     Semi-additive facts, such as account balances, cannot be summed across the time dimension.
   * non-additive
