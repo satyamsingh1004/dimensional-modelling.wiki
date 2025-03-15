@@ -16,4 +16,5 @@
 
 * Types:
   * semi-additive
+    Semi-additive facts, such as account balances, cannot be summed across the time dimension.
   * non-additive
