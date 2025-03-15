@@ -8,3 +8,5 @@
    * Operational record keeping
    * Analytical decision making
 
+* the operational systems are where you put the data in, and the DW/BI system is where you get the data out.
+
