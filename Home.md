@@ -1,3 +1,5 @@
 * Principle: With the business needs firmly in hand, we work backwards through the logical and then physical designs, along with decisions about technology and tools.
 
 * There’s a role for dimensional modeling regardless of one's architectural persuasion.
+
+* Data Capture > Data Analysis
