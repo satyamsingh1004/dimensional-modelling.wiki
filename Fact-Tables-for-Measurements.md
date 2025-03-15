@@ -2,3 +2,11 @@
 * The term fact represents a business measure
 * Each row in a fact table corresponds to a measurement event.
 * The data on each row is at a specific level of detail, referred to as the grain
+* Business process measurement events translate into fact tables
+
+* Principles:
+  * One of the core tenets of dimensional modeling is that all the measurement rows in a fact table must be at the same grain.
+
+
+
+![image](https://github.com/user-attachments/assets/5b987255-73a5-4c31-9c8a-a07313747431)
