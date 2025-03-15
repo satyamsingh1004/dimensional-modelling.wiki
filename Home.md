@@ -3,3 +3,8 @@
 * There’s a role for dimensional modeling regardless of one's architectural persuasion.
 
 * Data Capture > Data Analysis
+
+* Organization data or information for two purposes:
+   * Operational record keeping
+   * Analytical decision making
+
