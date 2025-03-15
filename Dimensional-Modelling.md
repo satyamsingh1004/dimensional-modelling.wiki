@@ -11,6 +11,8 @@ performance, and resilience to change.
 
 * If your DW/BI environment includes either star schemas or OLAP cubes, it leverages dimensional concepts. Both stars and cubes have a common logical design with recognizable dimensions; however, the physical implementation differs.
 
+* cubes deliver superior query performance because of the pre-calculations, indexing strategies, and other optimizations. 
+
 
 
 
