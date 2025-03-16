@@ -8,7 +8,8 @@
 
 ### Notes
 * Dimension attributes serve as the primary source of query constraints, groupings, and report labels. 
-*  the data warehouse is only as good as the dimension attributes
+* the data warehouse is only as good as the dimension attributes
+* Dimensions provide the entry points to the data, and the final labels and groupings on all DW/BI analyses.
 
 ### Examples
 
