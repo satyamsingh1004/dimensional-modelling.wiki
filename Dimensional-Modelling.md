@@ -16,6 +16,9 @@ performance, and resilience to change.
 
 * cubes deliver superior query performance because of the pre-calculations, indexing strategies, and other optimizations. 
 
+### Important Points
+* All the dimensional structures must be built using common, conformed dimensions. This is the basis of the enterprise data warehouse bus architecture.
+
 
 
 
