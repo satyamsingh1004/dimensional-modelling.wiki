@@ -18,6 +18,9 @@ performance, and resilience to change.
 
 ### Important Points
 * All the dimensional structures must be built using common, conformed dimensions. This is the basis of the enterprise data warehouse bus architecture.
+* Data in the query-able presentation area of the DW/BI system must be dimensional, atomic (complemented by performance-enhancing aggregates), business 
+  process-centric, and adhere to the enterprise data warehouse bus architecture.
+  The data must not be structured according to individual departments’ interpretation of the data.
 
 
 
