@@ -14,3 +14,6 @@ difficult to-query normalized structures, while delivering departmentally incomp
 ### Kimball DW/BI architecture
 ![image](https://github.com/user-attachments/assets/475f4b9d-0081-4330-9f2b-0f64787b846c)
 
+Hybrid Hub-and-Spoke and Kimball Architecture
+
+
